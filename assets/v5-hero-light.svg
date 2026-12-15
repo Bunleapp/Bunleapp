@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="660" viewBox="0 0 880 330" role="img" aria-label="Bunleap Pin, Student, Phnom Penh, Cambodia. Not quite there, but getting somewhere.">
+<style>
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+  @keyframes fadeUp { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform:none } }
+  @keyframes show { to { opacity:1 } }
+  .cur { animation: blink 1s steps(1) infinite; }
+  .fu { opacity:0; animation: fadeUp .6s ease-out forwards; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+
+  .ln { opacity:0; animation: show 0s forwards; }
+  .spin { transform-box: fill-box; transform-origin: center; animation: rot 60s linear infinite; }
+  @keyframes rot { to { transform: rotate(360deg) } }
+</style>
+
+<defs>
+  <radialGradient id="g" cx="22%" cy="10%" r="80%"><stop offset="0" stop-color="#14B8A6" stop-opacity=".18"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="880" height="330" rx="18"/></clipPath>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#EFF8F5" stop-opacity="1"/><stop offset=".45" stop-color="#EFF8F5" stop-opacity=".2"/><stop offset="1" stop-color="#EFF8F5" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="880" height="330" fill="#EFF8F5"/>
+  <g stroke="#CFE5DE" stroke-width="1" opacity=".55"><path d="M0 0V330"/><path d="M28 0V330"/><path d="M56 0V330"/><path d="M84 0V330"/><path d="M112 0V330"/><path d="M140 0V330"/><path d="M168 0V330"/><path d="M196 0V330"/><path d="M224 0V330"/><path d="M252 0V330"/><path d="M280 0V330"/><path d="M308 0V330"/><path d="M336 0V330"/><path d="M364 0V330"/><path d="M392 0V330"/><path d="M420 0V330"/><path d="M448 0V330"/><path d="M476 0V330"/><path d="M504 0V330"/><path d="M532 0V330"/><path d="M560 0V330"/><path d="M588 0V330"/><path d="M616 0V330"/><path d="M644 0V330"/><path d="M672 0V330"/><path d="M700 0V330"/><path d="M728 0V330"/><path d="M756 0V330"/><path d="M784 0V330"/><path d="M812 0V330"/><path d="M840 0V330"/><path d="M868 0V330"/><path d="M0 0H880"/><path d="M0 28H880"/><path d="M0 56H880"/><path d="M0 84H880"/><path d="M0 112H880"/><path d="M0 140H880"/><path d="M0 168H880"/><path d="M0 196H880"/><path d="M0 224H880"/><path d="M0 252H880"/><path d="M0 280H880"/><path d="M0 308H880"/></g>
+  <rect width="880" height="330" fill="url(#fade)"/>
+  <rect width="880" height="330" fill="url(#g)"/>
+  <g fill="none" stroke="#CFE5DE" stroke-width="1.2" class="spin">
+    <circle cx="698.0" cy="172.0" r="150"/><circle cx="698.0" cy="172.0" r="110" stroke-dasharray="3 7"/>
+  </g>
+</g>
+<rect x=".5" y=".5" width="879" height="329" rx="18" fill="none" stroke="#CFE5DE"/>
+<!-- chip -->
+<rect x="32" y="28" width="34" height="22" rx="5" fill="#F6FBF9" stroke="#CFE5DE"/>
+<text class="m" x="49" y="43" font-size="11" text-anchor="middle" fill="#0F9F8A">&lt;/&gt;</text>
+<text class="m" x="76" y="43" font-size="11" letter-spacing="1.5" fill="#4F6B64">GITHUB / PROFILE</text>
+<!-- headline -->
+<g class="fu" style="animation-delay:.1s"><text class="m" x="32" y="112" font-size="16" letter-spacing="2.5" fill="#0F9F8A">STUDENT</text></g>
+<g class="fu" style="animation-delay:.25s"><text class="s" x="30" y="166" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#0C1F1B">Bunleap Pin</text></g>
+<g class="fu" style="animation-delay:.4s">
+  <text class="s" x="32" y="206" font-size="19" fill="#4F6B64">Not quite there,</text>
+  <text class="s" x="32" y="232" font-size="19" fill="#4F6B64">but getting somewhere</text>
+</g>
+<text class="m" x="32" y="300" font-size="13" letter-spacing="2" fill="#0C1F1B">PHNOM PENH, CAMBODIA</text>
+<text class="m" x="848" y="300" font-size="13" letter-spacing="2" text-anchor="end" fill="#0F9F8A">&gt; HELLO, WORLD<tspan class="cur">_</tspan></text>
+<!-- code window -->
+<g class="fu" style="animation-delay:.5s">
+  <rect x="548" y="92" width="300" height="160" rx="10" fill="#FFFFFF" stroke="#CFE5DE"/>
+  <path d="M548.5 124H847.5" stroke="#CFE5DE"/>
+  <circle cx="564" cy="108" r="3.5" fill="#4F6B64" opacity=".6"/><circle cx="575" cy="108" r="3.5" fill="#4F6B64" opacity=".4"/><circle cx="586" cy="108" r="3.5" fill="#4F6B64" opacity=".25"/>
+  <text class="m" x="600" y="112" font-size="11" fill="#4F6B64">profile.ts</text>
+  <text class="m" x="564" y="154" font-size="12" fill="#4F6B64" opacity=".55">01</text><text class="m ln" x="592" y="154" font-size="13" style="animation-delay:0.90s"><tspan fill="#0F9F8A">const </tspan><tspan fill="#0C1F1B">dev</tspan><tspan fill="#4F6B64"> = {</tspan></text><text class="m" x="564" y="174" font-size="12" fill="#4F6B64" opacity=".55">02</text><text class="m ln" x="592" y="174" font-size="13" style="animation-delay:1.25s"><tspan fill="#4F6B64">  focus: </tspan><tspan fill="#0F9F8A">"web"</tspan><tspan fill="#4F6B64">,</tspan></text><text class="m" x="564" y="194" font-size="12" fill="#4F6B64" opacity=".55">03</text><text class="m ln" x="592" y="194" font-size="13" style="animation-delay:1.60s"><tspan fill="#4F6B64">  role: </tspan><tspan fill="#0F9F8A">"student"</tspan><tspan fill="#4F6B64">,</tspan></text><text class="m" x="564" y="214" font-size="12" fill="#4F6B64" opacity=".55">04</text><text class="m ln" x="592" y="214" font-size="13" style="animation-delay:1.95s"><tspan fill="#4F6B64">  status: </tspan><tspan fill="#0F9F8A">"building"</tspan></text><text class="m" x="564" y="234" font-size="12" fill="#4F6B64" opacity=".55">05</text><text class="m ln" x="592" y="234" font-size="13" style="animation-delay:2.30s"><tspan fill="#4F6B64">};</tspan></text>
+</g>
+
+</svg>

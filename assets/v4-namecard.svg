@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="864" viewBox="0 0 720 432" role="img" aria-label="Name card for Bunleap Pin, Student. Front shows a terminal with whoami; back shows phone 011 865 519, email bunleappin@gmail.com, website bunleappin.tech and a QR code.">
+  <defs>
+    <clipPath id="r"><rect width="672" height="384" rx="20"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace; }
+    .card { transform-box: fill-box; transform-origin: 50% 50%; animation: flip 10s ease-in-out infinite; }
+    .front { animation: showFront 10s linear infinite; }
+    .back  { animation: showBack 10s linear infinite; opacity: 0; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes flip {
+      0%, 40% { transform: scaleX(1); }
+      45% { transform: scaleX(0.002); }
+      50%, 90% { transform: scaleX(1); }
+      95% { transform: scaleX(0.002); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes showFront { 0%, 44.9% { opacity: 1; } 45%, 94.9% { opacity: 0; } 95%, 100% { opacity: 1; } }
+    @keyframes showBack  { 0%, 44.9% { opacity: 0; } 45%, 94.9% { opacity: 1; } 95%, 100% { opacity: 0; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .card, .front, .back, .cursor { animation: none; } }
+  </style>
+  <g transform="translate(24 24)">
+    <g class="card">
+      <g clip-path="url(#r)">
+  <g class="front">
+    <rect width="672" height="384" fill="#0A0A0B"/>
+    
+    <rect width="672" height="48" rx="0" fill="#1A1A1C"/>
+    <rect y="47" width="672" height="2" fill="#2A2A2E"/>
+    <circle cx="34" cy="24" r="8" fill="#FF5F57"/>
+    <circle cx="60" cy="24" r="8" fill="#FEBC2E"/>
+    <circle cx="86" cy="24" r="8" fill="#28C840"/>
+    <text x="336.0" y="29" text-anchor="middle" font-size="16" fill="#9A9AA2">{ Japchayy } — zsh</text>
+    <text x="36" y="118" font-size="19"><tspan fill="#4ADE80">japchayy@dev</tspan><tspan fill="#8A8A92">:~$</tspan><tspan fill="#E6E6E6"> whoami</tspan></text>
+    <text x="34" y="170" font-size="48" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Bunleap Pin</text>
+    <text x="36" y="222" font-size="19"><tspan fill="#4ADE80">japchayy@dev</tspan><tspan fill="#8A8A92">:~$</tspan><tspan fill="#E6E6E6"> cat role.txt</tspan></text>
+    <text x="36" y="258" font-size="22" fill="#D4D4D8">Student</text>
+    <text x="36" y="310" font-size="19"><tspan fill="#4ADE80">japchayy@dev</tspan><tspan fill="#8A8A92">:~$</tspan><tspan fill="#E6E6E6"> </tspan></text>
+    <rect class="cursor" x="218.4" y="292" width="12" height="22" fill="#4ADE80"/>
+    <text x="642" y="360" text-anchor="end" font-size="14" fill="#3F3F46">auto-flip ↻</text>
+  </g>
+  <g class="back">
+    <rect width="672" height="384" fill="#0A0A0B"/>
+    
+    <rect width="672" height="48" rx="0" fill="#1A1A1C"/>
+    <rect y="47" width="672" height="2" fill="#2A2A2E"/>
+    <circle cx="34" cy="24" r="8" fill="#FF5F57"/>
+    <circle cx="60" cy="24" r="8" fill="#FEBC2E"/>
+    <circle cx="86" cy="24" r="8" fill="#28C840"/>
+    <text x="336.0" y="29" text-anchor="middle" font-size="16" fill="#9A9AA2">contact.sh</text>
+    <text x="36" y="112" font-size="17"><tspan fill="#4ADE80">$</tspan><tspan fill="#E6E6E6"> ./contact.sh --all</tspan></text>
+    <g font-size="17">
+      <text x="36" y="156" fill="#8A8A92">phone</text><text x="112" y="156" fill="#F4F4F5">011 865 519</text>
+      <text x="36" y="190" fill="#8A8A92">email</text><text x="112" y="190" fill="#F4F4F5">bunleappin@gmail.com</text>
+      <text x="36" y="224" fill="#8A8A92">web</text><text x="112" y="224" fill="#F4F4F5">bunleappin.tech</text>
+    </g>
+    <text x="36" y="270" font-size="17" fill="#4ADE80">$</text>
+    <rect class="cursor" x="56" y="254" width="10" height="20" fill="#4ADE80"/>
+    <rect x="464" y="117.0" width="172" height="172" rx="12" fill="#FFFFFF"/>
+    <path transform="translate(475 128.0)" d="M0 0h42v6h-42zM54 0h6v6h-6zM66 0h6v6h-6zM84 0h6v6h-6zM108 0h42v6h-42zM0 6h6v6h-6zM36 6h6v6h-6zM48 6h6v6h-6zM60 6h12v6h-12zM78 6h12v6h-12zM96 6h6v6h-6zM108 6h6v6h-6zM144 6h6v6h-6zM0 12h6v6h-6zM12 12h18v6h-18zM36 12h6v6h-6zM48 12h18v6h-18zM72 12h6v6h-6zM90 12h6v6h-6zM108 12h6v6h-6zM120 12h18v6h-18zM144 12h6v6h-6zM0 18h6v6h-6zM12 18h18v6h-18zM36 18h6v6h-6zM48 18h6v6h-6zM66 18h36v6h-36zM108 18h6v6h-6zM120 18h18v6h-18zM144 18h6v6h-6zM0 24h6v6h-6zM12 24h18v6h-18zM36 24h6v6h-6zM60 24h24v6h-24zM96 24h6v6h-6zM108 24h6v6h-6zM120 24h18v6h-18zM144 24h6v6h-6zM0 30h6v6h-6zM36 30h6v6h-6zM78 30h12v6h-12zM108 30h6v6h-6zM144 30h6v6h-6zM0 36h42v6h-42zM48 36h6v6h-6zM60 36h6v6h-6zM72 36h6v6h-6zM84 36h6v6h-6zM96 36h6v6h-6zM108 36h42v6h-42zM48 42h24v6h-24zM0 48h6v6h-6zM36 48h6v6h-6zM48 48h6v6h-6zM66 48h48v6h-48zM126 48h18v6h-18zM0 54h12v6h-12zM18 54h12v6h-12zM60 54h18v6h-18zM90 54h6v6h-6zM102 54h6v6h-6zM114 54h30v6h-30zM6 60h12v6h-12zM24 60h6v6h-6zM36 60h6v6h-6zM54 60h12v6h-12zM84 60h12v6h-12zM102 60h12v6h-12zM120 60h12v6h-12zM138 60h12v6h-12zM0 66h6v6h-6zM12 66h12v6h-12zM42 66h24v6h-24zM72 66h6v6h-6zM102 66h12v6h-12zM126 66h6v6h-6zM144 66h6v6h-6zM12 72h6v6h-6zM30 72h12v6h-12zM90 72h6v6h-6zM108 72h12v6h-12zM144 72h6v6h-6zM0 78h12v6h-12zM18 78h12v6h-12zM42 78h12v6h-12zM60 78h6v6h-6zM72 78h6v6h-6zM90 78h12v6h-12zM114 78h6v6h-6zM138 78h6v6h-6zM0 84h6v6h-6zM24 84h6v6h-6zM36 84h12v6h-12zM54 84h6v6h-6zM84 84h24v6h-24zM114 84h18v6h-18zM138 84h12v6h-12zM0 90h6v6h-6zM12 90h12v6h-12zM60 90h6v6h-6zM72 90h6v6h-6zM96 90h6v6h-6zM114 90h6v6h-6zM126 90h12v6h-12zM144 90h6v6h-6zM0 96h6v6h-6zM12 96h6v6h-6zM30 96h18v6h-18zM54 96h6v6h-6zM72 96h54v6h-54zM132 96h6v6h-6zM48 102h6v6h-6zM96 102h6v6h-6zM120 102h6v6h-6zM0 108h42v6h-42zM54 108h6v6h-6zM72 108h6v6h-6zM84 108h6v6h-6zM96 108h6v6h-6zM108 108h6v6h-6zM120 108h6v6h-6zM144 108h6v6h-6zM0 114h6v6h-6zM36 114h6v6h-6zM66 114h6v6h-6zM84 114h18v6h-18zM120 114h6v6h-6zM138 114h6v6h-6zM0 120h6v6h-6zM12 120h18v6h-18zM36 120h6v6h-6zM54 120h72v6h-72zM132 120h18v6h-18zM0 126h6v6h-6zM12 126h18v6h-18zM36 126h6v6h-6zM54 126h6v6h-6zM72 126h42v6h-42zM138 126h12v6h-12zM0 132h6v6h-6zM12 132h18v6h-18zM36 132h6v6h-6zM72 132h6v6h-6zM126 132h12v6h-12zM144 132h6v6h-6zM0 138h6v6h-6zM36 138h6v6h-6zM54 138h12v6h-12zM72 138h6v6h-6zM96 138h12v6h-12zM114 138h12v6h-12zM144 138h6v6h-6zM0 144h42v6h-42zM48 144h6v6h-6zM60 144h30v6h-30zM96 144h18v6h-18zM126 144h6v6h-6zM144 144h6v6h-6z" fill="#0A0A0B"/>
+    <text x="550" y="315.0" text-anchor="middle" font-size="15" fill="#A1A1AA"><tspan fill="#4ADE80">&gt;</tspan> open portfolio</text>
+  </g>
+      </g>
+      <rect width="672" height="384" rx="20" fill="none" stroke="#2A2A2E" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

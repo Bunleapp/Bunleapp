@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="180" viewBox="0 0 880 90" role="img" aria-label="Name card">
+<style>
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }
+  .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  @keyframes blink { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+  @keyframes fadeUp { from { opacity:0; transform: translateY(8px) } to { opacity:1; transform:none } }
+  @keyframes show { to { opacity:1 } }
+  .cur { animation: blink 1s steps(1) infinite; }
+  .fu { opacity:0; animation: fadeUp .6s ease-out forwards; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+</style>
+<text class="m" x="28" y="38" font-size="11" letter-spacing="1.5" fill="#0F9F8A">/ CARD</text><text class="s" x="28" y="72" font-size="26" font-weight="700" fill="#0C1F1B">Name card</text>
+</svg>
